@@ -1,1 +1,1 @@
-![](C:\Users\kripa.kalyanraman\Pictures\Patterns.jpg)
+n
